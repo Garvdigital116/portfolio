@@ -1,0 +1,173 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    line-height: 1.5;
+    color: #333;
+    background-color: #f4f4f4;
+}
+
+
+.container {
+    width: 80%; 
+    margin: 0 auto;
+    overflow: hidden;
+}
+
+
+h1, h2, h3 {
+    color: #2c3e50;
+    margin-bottom: 15px;
+}
+
+h2 {
+    text-align: center;
+    font-size: 30px;
+    margin-top: 20px;
+}
+
+
+header {
+    background: #2c3e50;
+    color: #ffffff;
+    padding: 20px 0;
+    border-bottom: #3498db 3px solid;
+}
+
+header a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+header ul {
+    float: right; 
+    list-style: none;
+    margin-top: 10px;
+}
+
+header li {
+    display: inline;
+    padding: 0 10px;
+}
+
+header a:hover {
+    color: #3498db;
+}
+
+.hero {
+    background-color: #3498db;
+    color: white;
+    padding: 60px 0;
+    text-align: center;
+}
+
+.hero h2 {
+    color: white;
+    font-size: 40px;
+}
+
+
+section {
+    padding: 40px 0;
+    background: #fff;
+    margin-bottom: 10px;
+}
+
+.about-content {
+    text-align: center;
+}
+
+.profile-photo {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%; 
+    border: 3px solid #3498db;
+}
+
+
+.skills-grid {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.skill-item {
+    display: inline-block; 
+    background: #ecf0f1;
+    width: 120px;
+    margin: 10px;
+    padding: 15px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+
+.portfolio-item {
+    width: 30%; 
+    float: left;
+    background: #fff;
+    margin: 1.5%;
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: center;
+}
+
+.portfolio-item img {
+    width: 100%;
+    height: auto;
+}
+
+
+.contact-form {
+    width: 60%;
+    margin: 0 auto;
+}
+
+.contact-form input, .contact-form textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+}
+
+.btn {
+    background: #3498db;
+    color: #fff;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background: #2980b9;
+}
+
+
+footer {
+    padding: 20px;
+    background: #2c3e50;
+    color: #fff;
+    text-align: center;
+    margin-top: 20px;
+}
+
+
+@media (max-width: 768px) {
+    .container {
+        width: 95%;
+    }
+    .portfolio-item {
+        width: 90%;
+        float: none;
+        margin: 10px auto;
+    }
+    header ul {
+        float: none;
+        text-align: center;
+    }
+}
